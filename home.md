@@ -2,6 +2,6 @@
 
 A faire ...
 
-[Connexion ethernet directe](Connexion_ethernet_directe)
+[Connexion ethernet directe](ConnexionEthernetDirecte)
 
 [Base de donnée](BaseDonnees)
