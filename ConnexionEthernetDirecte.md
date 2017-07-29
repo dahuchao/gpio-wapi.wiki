@@ -23,3 +23,9 @@ Pinguer le RASPBERRY
 `ping raspberrypi.local`
 
 `ping 169.254.206.126`
+
+## Configuration PUTTY
+
+Host name : 169.254.206.126
+Login Username : pi
+Extra Putty Arguments : -pw raspberry
