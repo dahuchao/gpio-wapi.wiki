@@ -21,4 +21,5 @@ Reconfiguration de l'interface ethernet pour reprendre une nouvelle adresse
 Pinguer le RASPBERRY
 
 `ping raspberrypi.local`
+
 `ping 169.254.206.126`
