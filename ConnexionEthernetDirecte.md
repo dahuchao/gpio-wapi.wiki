@@ -53,4 +53,12 @@ wpa-psk "C494C29F99797EEED3DDD35442"
 ```
 
 Ajout d'une route pour internet 
+
 `sudo route add default gw 192.168.1.1 wlan0`
+
+Pour la rendre persistante : 
+
+`sudo nano /etc/network/interfaces`
+
+`post-up route add default gw 192.168.1.1 wlan0` ?
+
