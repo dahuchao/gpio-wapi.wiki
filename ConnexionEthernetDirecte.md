@@ -2,7 +2,7 @@
 
 Ressource : http://www.makeuseof.com/tag/directly-connect-raspberry-pi-without-internet/
 
-## Utiliser réseau box
+## Utiliser réseau ethernet box
 
 En secours, si la connexion directe n'est pas possible, on pourra facilement se connecter au RASPBERRY en utilisant le réseau local de la box. Il suffit de le connecter à la box avec un cable RJ45. Le RASPBERRY obtiendra une IP du DHCP de la box. Pour retrouver son adresse, il suffit d'ouvrir la console d'administration de la box (http://livebox), d'explorer la rubrique équipements connectés/réseau local filaire.
 
@@ -29,3 +29,28 @@ Pinguer le RASPBERRY
 Host name : 169.254.206.126
 Login Username : pi
 Extra Putty Arguments : -pw raspberry
+
+## Utiliser réseau wifi box
+
+Au quotidien le réseau wiki est le plus simple d'emploi mais le plus fragile !
+
+Pour mettre en place ce réseau : 
+
+`sudo nano /etc/network/interfaces`
+
+```
+#allow-hotplug wlan0
+#iface wlan0 inet manual
+#    wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+
+allow-hotplug wlan0
+iface wlan0 inet static
+address 192.168.0.150
+netmask 255.255.255.0
+gateway 192.168.0.1
+wpa-ssid "Livebox-3796"
+wpa-psk "C494C29F99797EEED3DDD35442"
+```
+
+Ajout d'une route pour internet 
+`sudo route add default gw 192.168.1.1 wlan0`
