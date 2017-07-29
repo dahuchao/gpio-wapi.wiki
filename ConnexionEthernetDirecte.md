@@ -4,7 +4,7 @@ Ressource : http://www.makeuseof.com/tag/directly-connect-raspberry-pi-without-i
 
 ## Utiliser réseau ethernet box
 
-En secours, si la connexion directe n'est pas possible, on pourra facilement se connecter au RASPBERRY en utilisant le réseau local de la box. Il suffit de le connecter à la box avec un cable RJ45. Le RASPBERRY obtiendra une IP du DHCP de la box. Pour retrouver son adresse, il suffit d'ouvrir la console d'administration de la box (http://livebox), d'explorer la rubrique équipements connectés/réseau local filaire.
+En secours, si la connexion directe n'est pas possible, on pourra facilement se connecter au RASPBERRY en utilisant le réseau local de la box. Il suffit de le connecter à la box avec un cable RJ45. Le RASPBERRY obtiendra une IP du DHCP de la box. Pour retrouver son adresse, il suffit d'ouvrir la console d'administration de la box (http://livebox ou http://192.168.1.1/), d'explorer la rubrique équipements connectés/réseau local filaire.
 
 ## Connexion directe
 
