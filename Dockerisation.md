@@ -1,5 +1,7 @@
 La dockerisation n'a pas réussit. La création des scripts NPM et du dockerfile a été réalisé. La fabrication d'une image sur cette base et le démarrage du container se passe bien. L'application tourne et réponds aux requêtes http mais les traitements sur les ports du RASPBERRY ne fonctionnent pas.
 
+Impossible de trouver une image docker pour RASPBIAN JESSIE (ARM) de nodejs. Toutes sont fondées sur iojs.
+
 ## Lancement pas docker
 
 Fabrication de l'image applicative
@@ -9,3 +11,7 @@ Fabrication de l'image applicative
 Démarrage d'un conteneur
 
 `docker run -d -p 3000:3000 dahu.chao/gpio-wapi`
+
+## Divers ressources
+
+https://github.com/dahuchao/rpi-node-example-hello-world
