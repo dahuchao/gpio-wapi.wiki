@@ -11,3 +11,7 @@ Afin d’activer le module 1-wire il vous suffit d’ouvrir et modifier le fichi
 Et d’y rajouter à la fin la ligne suivante :
 
 `dtoverlay=w1-gpio,gpiopin=4`
+
+## Branchements
+
+![](https://goo.gl/photos/wcfbMoQaAbmhmazLA)
