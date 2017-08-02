@@ -14,4 +14,5 @@ Et d’y rajouter à la fin la ligne suivante :
 
 ## Branchements
 
-![](https://goo.gl/photos/wcfbMoQaAbmhmazLA)
+![test](https://goo.gl/photos/wcfbMoQaAbmhmazLA)
+
