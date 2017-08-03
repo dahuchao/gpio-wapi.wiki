@@ -2,14 +2,23 @@
 
 ###Installation sous la forme d'un service
 
-cd gpio-wapi
-sudo forever-service install gpio-wapi --script serveur.js
+Installation de l'outil PM2
 
-Commands to interact with service gpio-wapi
-* Start   - "sudo service gpio-wapi start"
-* Stop    - "sudo service gpio-wapi stop"
-* Status  - "sudo service gpio-wapi status"
-* Restart - "sudo service gpio-wapi restart"
+sudo npm install -g pm2
+
+Configuration de PM2 pour
+
+sudo pm2 startup systemd
+
+Exploration du dossier de l'application
+
+cd gpio-wapi/
+
+Démarrage du service applicatif
+
+sudo pm2 start serveur.js
+
+Ressource : https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-debian-8
 
 ### Divers
 
