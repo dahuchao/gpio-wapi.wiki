@@ -4,19 +4,22 @@
 
 Installation de l'outil PM2
 
-sudo npm install -g pm2
+`sudo npm install -g pm2`
 
 Configuration de PM2 pour
 
+```
 sudo pm2 startup systemd
+pm2 save
+```
 
 Exploration du dossier de l'application
 
-cd gpio-wapi/
+`cd gpio-wapi/`
 
 Démarrage du service applicatif
 
-sudo pm2 start serveur.js
+`sudo pm2 start serveur.js`
 
 Ressource : https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-debian-8
 
