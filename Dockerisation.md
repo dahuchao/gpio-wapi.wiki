@@ -12,6 +12,14 @@ Démarrage d'un conteneur
 
 `docker run -d -p 3000:3000 dahu.chao/gpio-wapi`
 
+Voir la liste des conteneurs
+
+`docker ps`
+
+Voir les logs d'un conteneur
+
+`docker log <PID>`
+
 ## Divers ressources
 
 https://github.com/dahuchao/rpi-node-example-hello-world
