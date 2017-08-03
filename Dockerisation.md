@@ -10,7 +10,7 @@ Fabrication de l'image applicative
 
 Démarrage d'un conteneur
 
-`docker run --privileged -d -p 3000:3000 dahu.chao/gpio-wapi`
+`docker run --privileged --restart always -d -p 80:3000 dahu.chao/gpio-wapi`
 
 Voir la liste des conteneurs
 
