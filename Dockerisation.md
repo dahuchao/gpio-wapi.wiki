@@ -18,8 +18,9 @@ Voir la liste des conteneurs
 
 Voir les logs d'un conteneur
 
-`docker log <PID>`
+`docker logs <PID>`
 
 ## Divers ressources
 
-https://github.com/dahuchao/rpi-node-example-hello-world
+* https://github.com/dahuchao/rpi-node-example-hello-world
+* https://blog.alexellis.io/gpio-on-swarm/
