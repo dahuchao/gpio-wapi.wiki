@@ -29,3 +29,5 @@ Voir le journal d'un service
 
 Ressources : 
 * https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-debian-8
+* https://github.com/Unitech/pm2/issues/1654
+* https://openclassrooms.com/courses/des-applications-ultra-rapides-avec-node-js/gerer-son-application-avec-pm2
