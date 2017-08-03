@@ -21,9 +21,19 @@ Démarrage du service applicatif
 
 `sudo pm2 start serveur.js`
 
+Voir la liste des services démarrés
+
+`pm2 list`
+
+Voir le journal d'un service
+
+`pm2 logs serveur`
+
 Ressource : https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-debian-8
 
 ### Divers
+
+[Création d'un service système](ServiceApplicatif)
 
 [Capteur de température](CapteurTemp)
 
