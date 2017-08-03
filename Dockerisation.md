@@ -2,7 +2,7 @@ La dockerisation n'a pas réussit. La création des scripts NPM et du dockerfile
 
 Impossible de trouver une image docker pour RASPBIAN JESSIE (ARM) de nodejs. Toutes sont fondées sur iojs.
 
-## Lancement pas docker
+## Lancement par docker
 
 Fabrication de l'image applicative
 
