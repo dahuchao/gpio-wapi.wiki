@@ -1,8 +1,12 @@
-La dockerisation n'a pas réussit. La création des scripts NPM et du dockerfile a été réalisé. La fabrication d'une image sur cette base et le démarrage du container se passe bien. L'application tourne et réponds aux requêtes http mais les traitements sur les ports du gpio du RASPBERRY ne fonctionnent pas.
+L'application dispose dans ses sources d'un fichier Dockerfile.
 
-Impossible de trouver une image docker pour RASPBIAN JESSIE (ARM) de nodejs, j'ai créé ma propre image : voir projet dahu.chao/rpi-node.
+Impossible de trouver une image docker portant une version récente de nodejs pour RASPBIAN JESSIE (ARM), j'ai du créé ma propre image : voir projet dahu.chao/rpi-node.
 
-## Lancement par docker
+Pour que les programmes tournant dans docker puissent manipuler le port GPIO, j'ai du donner des privilèges au conteneur (option --privileged).
+
+Installer les sources de l'application
+
+`git clone https://github.com/dahuchao/gpio-wapi.git`
 
 Fabrication de l'image applicative
 
