@@ -87,3 +87,5 @@ network={
 # Comment garder la session ssh ouverte ?
 
 Par défaut, assez vite (trop vite :-( la session tombe en timeout. Pour empécher cela, revoir la configuration du putty/Settings/Connection/Seconds between keepalives : 24.
+
+Ressource : https://patrickmn.com/aside/how-to-keep-alive-ssh-sessions/
