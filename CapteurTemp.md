@@ -14,7 +14,6 @@ Et d’y rajouter à la fin la ligne suivante :
 
 ## Branchements
 
-![test](https://goo.gl/photos/wcfbMoQaAbmhmazLA)
+![test](https://github.com/dahuchao/gpio-wapi/blob/master/doc/images/IMG_20170802_223803.jpg)
 
-[[https://github.com/dahuchao/gpio-wapi/blob/master/doc/images/IMG_20170802_223803.jpg]]
- Contact a human
+![test](https://github.com/dahuchao/gpio-wapi/blob/master/doc/images/IMG_20170802_223826.jpg)
