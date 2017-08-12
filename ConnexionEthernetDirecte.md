@@ -62,3 +62,28 @@ Pour la rendre persistante :
 
 `post-up route add default gw 192.168.1.1 wlan0` ?
 
+## Alternative par wpa_supplicant
+
+Configuration des deux wifi maisons : 
+sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+```
+country=GB
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+
+network={
+    ssid="Livebox-e431"
+    psk="9F1142ACA534533C645D5E4AE2"
+    key_mgmt=WPA-PSK
+}
+
+network={
+    ssid="Livebox-3796"
+    psk="C494C29F99797EEED3DDD35442"
+    key_mgmt=WPA-PSK
+}
+```
+
+# Comment garder la session ssh ouverte ?
+
+Par défaut, assez vite (trop vite :-( la session tombe en timeout. Pour empécher cela, revoir la configuration du putty/Settings/Connection/Seconds between keepalives : 24.
