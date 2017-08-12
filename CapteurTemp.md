@@ -16,3 +16,5 @@ Et d’y rajouter à la fin la ligne suivante :
 
 ![test](https://goo.gl/photos/wcfbMoQaAbmhmazLA)
 
+[[https://github.com/dahuchao/gpio-wapi/blob/master/doc/images/IMG_20170802_223803.jpg]]
+ Contact a human
