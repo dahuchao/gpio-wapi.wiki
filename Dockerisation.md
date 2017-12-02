@@ -6,7 +6,9 @@ Pour que les programmes tournant dans docker puissent manipuler le port GPIO, j'
 
 Installer les sources de l'application
 
-`git clone https://github.com/dahuchao/gpio-wapi.git`
+```shell
+git clone https://github.com/dahuchao/gpio-wapi.git
+```
 
 Fabrication de l'image applicative
 
