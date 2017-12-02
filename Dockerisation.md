@@ -17,15 +17,15 @@ Fabrication de l'image applicative
 
 Démarrage d'un conteneur
 
-`docker run --privileged --restart always -d -p 80:3000 dahu.chao/gpio-wapi`
+`sudo docker run --privileged --restart always -d -p 80:3000 dahu.chao/gpio-wapi`
 
 Voir la liste des conteneurs
 
-`docker ps`
+`sudo docker ps`
 
 Voir les logs d'un conteneur
 
-`docker logs <PID>`
+`sudo docker logs <PID>`
 
 ## Divers ressources
 
