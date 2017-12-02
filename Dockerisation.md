@@ -10,7 +10,8 @@ Installer les sources de l'application
 
 Fabrication de l'image applicative
 
-`docker build -t dahu.chao/gpio-wapi .`
+`docker build -t dahu.chao/gpio-wapi .`  
+`sudo docker images`
 
 Démarrage d'un conteneur
 
